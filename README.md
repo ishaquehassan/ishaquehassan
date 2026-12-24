@@ -27,7 +27,7 @@
 
 **Flutter Framework Contributor from Pakistan, listed in Flutter's [Authors list](https://github.com/flutter/flutter/blob/master/AUTHORS#L150).** 13+ years in software engineering, based in Karachi. Currently **Engineering Manager** at [DigitalHire](https://digitalhire.ai), building the world's first integrated talent engine.
 
-I contribute directly to the **Flutter ecosystem**. **16 pull requests merged into the official Flutter org repos** (13 in [flutter](https://github.com/flutter/flutter), 3 in [devtools](https://github.com/flutter/devtools)) with 4 more in active review. Two of them were called out by name in the official **[Flutter 3.50 release notes](https://flutter.dev/blog/whats-new-in-flutter-3-50)**. My work spans painting APIs, focus and keyboard navigation, animation APIs, `flutter_tools`, DevTools internals, and documentation.
+I contribute directly to the **Flutter ecosystem**. **17 pull requests merged into the official Flutter org repos** (13 in [flutter](https://github.com/flutter/flutter), 4 in [devtools](https://github.com/flutter/devtools)) with 2 more in active review. Two of them were called out by name in the official **[Flutter 3.50 release notes](https://flutter.dev/blog/whats-new-in-flutter-3-50)**. My work spans painting APIs, focus and keyboard navigation, animation APIs, `flutter_tools`, DevTools internals, and documentation.
 
 Instructor of the **Flutter Urdu course** officially listed on [docs.flutter.dev/resources/courses](https://docs.flutter.dev/resources/courses#urdu). GDG Kolachi Mentor. 50+ production apps shipped.
 
@@ -60,12 +60,13 @@ The official **[What's new in Flutter 3.50](https://flutter.dev/blog/whats-new-i
 
 ---
 
-### 🔥 Flutter Ecosystem PRs (16 Merged + 4 Open)
+### 🔥 Flutter Ecosystem PRs (17 Merged + 2 Open)
 
 Contributions across the [official Flutter org repos](https://github.com/flutter), the framework and tooling that millions of developers use:
 
 | PR | Repo | Title | Status |
 |:---|:-----|:------|:------:|
+| [#10054](https://github.com/flutter/devtools/pull/10054) | devtools | Fix Performance page loading forever when the systrace recorder is in use | ✅ Merged · [📝 story](https://ishaqhassan.dev/blog/flutter-devtools-performance-page-stuck-loading.html) |
 | [#194071](https://github.com/flutter/flutter/pull/194071) | flutter | [flutter_tools] Print the Intel Mac deprecation warning on every command | ✅ Merged · [📝 story](https://ishaqhassan.dev/blog/flutter-intel-mac-deprecation-warning.html) |
 | [#10050](https://github.com/flutter/devtools/pull/10050) | devtools | Fix stale "no timeline event analysis data" message in Frame Analysis tab | ✅ Merged |
 | [#194934](https://github.com/flutter/flutter/pull/194934) | flutter | [flutter_tools] Stream web dev server proxy responses instead of buffering them | ✅ Merged |
@@ -82,10 +83,8 @@ Contributions across the [official Flutter org repos](https://github.com/flutter
 | [#183109](https://github.com/flutter/flutter/pull/183109) | flutter | Add `scrollPadding` property to DropdownMenu | ✅ Merged |
 | [#183097](https://github.com/flutter/flutter/pull/183097) | flutter | Fix RouteAware.didPushNext documentation | ✅ Merged |
 | [#183081](https://github.com/flutter/flutter/pull/183081) | flutter | Use double quotes in settings.gradle.kts template | ✅ Merged |
-| [#195952](https://github.com/flutter/flutter/pull/195952) | flutter | [flutter_tools] Use the generic macOS destination when the host arch is in EXCLUDED_ARCHS | 🔄 Open |
-| [#10054](https://github.com/flutter/devtools/pull/10054) | devtools | Fix Performance page loading forever when the systrace recorder is in use | 🔄 Open |
+| [#195952](https://github.com/flutter/flutter/pull/195952) | flutter | [flutter_tools] Only set the platform in the debug macOS destination when EXCLUDED_ARCHS is set | 🔄 Open |
 | [#186142](https://github.com/flutter/flutter/pull/186142) | flutter | Update iOS section of AppLocalizations template to current Xcode workflow | 🔄 Open |
-| [#183062](https://github.com/flutter/flutter/pull/183062) | flutter | Reset AppBar _scrolledUnder flag when scroll context changes | 🔄 Open |
 
 Also merged in the Flutter org: [#190064](https://github.com/flutter/flutter/pull/190064) added me to Flutter's [Authors list](https://github.com/flutter/flutter/blob/master/AUTHORS#L150), and [website#11663](https://github.com/flutter/website/pull/11663) added my Urdu course to the official docs.
 
@@ -173,7 +172,7 @@ Leading engineering for an AI-powered recruitment platform built with Flutter (W
 <td align="center" width="25%">
 <img width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" />
 <br><strong>Flutter Framework</strong><br>
-<sub>16 PRs merged, named twice<br>in the 3.50 release notes</sub>
+<sub>17 PRs merged, named twice<br>in the 3.50 release notes</sub>
 </td>
 <td align="center" width="25%">
 <img width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" />
@@ -265,11 +264,11 @@ Claude Code on your phone. Remote terminal for Claude sessions over WebSocket PT
 <!-- BLOG-POST-LIST:START -->
 | Article | Read Time |
 |---------|:---------:|
+| [Three Years of Spinning: Why the Flutter DevTools Performance Page Never Loaded](https://ishaqhassan.dev/blog/flutter-devtools-performance-page-stuck-loading.html) | 7 min |
 | [Once Was Easy to Miss: Flutter's Intel Mac Warning Now Prints on Every Command](https://ishaqhassan.dev/blog/flutter-intel-mac-deprecation-warning.html) | 11 min |
 | [Flutter 3.50 Is Out: 13 of My Commits Ship Inside, and the Release Blog Names Me Twice](https://ishaqhassan.dev/blog/flutter-3-50-my-commits.html) | 10 min |
 | [Five Lines, Two Attempts: Bringing skipTraversal to FocusableActionDetector](https://ishaqhassan.dev/blog/flutter-focusableactiondetector-skiptraversal.html) | 9 min |
 | [Run flutter upgrade: Nine of My Commits Ship Inside Flutter 3.47](https://ishaqhassan.dev/blog/flutter-3-47-my-commits.html) | 12 min |
-| [One Parameter, 75 Days: Shipping blendMode to Flutter's RawImage](https://ishaqhassan.dev/blog/flutter-rawimage-blendmode.html) | 8 min |
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [More articles on ishaqhassan.dev/blog](https://ishaqhassan.dev/blog/)
